@@ -1,2 +1,2 @@
-# leafdeck-updates
-LeafDeck by Four Leaf Software &amp; Development - downloads and updates (Windows installer + Android app).
+# Leafious
+Leafious by Four Leaf Software & Development - downloads and updates (Windows installer + Android app).
